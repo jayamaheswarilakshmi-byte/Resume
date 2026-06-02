@@ -1,0 +1,304 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"><link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap" rel="stylesheet">
+
+    <title>Resume</title>
+
+    <style>
+.resume{
+            width: 80%;
+            min-height: 1100px;
+            margin: 20px auto;
+            background: white;
+            padding: 20px;
+            box-shadow: 0 0 10px gray;
+            border-radius: 10px;
+            border: 2px solid gray;
+            font-family:Calibri, sans-serif;
+}
+         header{
+            text-align: center;
+            background-color:gray;
+            color: white;
+            padding: 10px;
+            border-radius: 10px;
+            position: relative; 
+             border: 2px solid black;
+             color: black;
+             align-items: flex-start;
+             gap:20px;
+             justify-content: space-between;
+           
+        }
+          .profile-pic{
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            border: 4px solid gray;
+            object-fit: cover;
+            margin-bottom: 15px;
+            position: absolute;
+            top: 5px;
+            right: 25px;
+            flex-wrap: wrap;
+        }
+        
+        
+
+        h1{
+            margin: 0;
+            font-size: 36px;
+        }
+ header p{
+            margin: 5px 0;
+        }
+
+        h2{
+            color: #00bfff;
+            }
+
+        ul{
+            padding-left: 20px;
+        }
+
+        a{
+            color:blue;
+            text-decoration: none;
+        }
+
+        a:hover{
+            text-decoration: underline;
+        }
+        .exp{
+            padding:10px;
+            width: 45%;
+            border:2px solid #00bfff;
+        align-items: center;
+        border-radius: 30px;
+         background-color:whitesmoke;
+        }
+.experience
+{
+    display: flex;
+    justify-content: space-between;
+
+}
+/* mobile View */
+@media screen and (max-width: 767px) {
+    .resume{
+        width: 95%;
+        padding: 15px;
+        overflow: scroll;
+    }
+
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .profile-pic {
+        margin-top: 10px; width: 50px;
+        height: 30px;
+        width:30px;
+
+    }}
+    @media screen and (min-width:768)and(max-width: 1024px) {
+       .resume {
+        width: 95%;
+        padding: 10px;
+        overflow: scroll;
+    }
+
+    header {
+        flex-direction: column;
+        text-align: center;
+        
+        
+    }
+
+    .profile-pic {
+        width: 27px;
+        height: 27px;
+        
+        
+    }
+.experience{justify-content: space-between;
+padding:10px;}
+    h1 {
+        font-size: 24px;
+    }
+
+    h2 {
+        font-size: 18px;
+    }
+
+    p, li {
+        font-size: 14px;
+    }#para{
+        width:27px;
+        
+    }
+}
+
+
+ </style>
+</head>
+<body class="resume">
+
+        <!-- Header -->
+     
+        <header>
+
+            <!-- Profile Photo -->
+           <img src="C:\Users\ASUS\OneDrive\Desktop\python course\sample html\images\jay.JPEG" width="100" height="100" class="profile-pic" >
+            <h1>Jayalakshmi Subramanian</h1>
+
+          <div class="para">  <p >
+                Chennai | Email: jayalakshmi@email.com | Phone: 7299094490
+            </p></div>
+
+            <p>Python Full Stack Developer</p>
+
+            <!-- Horizontal Line -->
+             <p>
+                GitHub:
+                <a href="https://github.com/jayamaheswarilakshmi-byte" target="_blank">
+                    github.com/yourusername
+                </a>
+                |
+                LinkedIn:
+                <a href="https://www.linkedin.com/in/jaya-lakshmi-651144310/" target="_blank">
+                    linkedin.com/in/yourprofile
+                </a>
+            </p>
+
+            <p>
+                YouTube:
+                <a href="https://www.youtube.com/@LearnForWin_Ramya/videos" target="_blank">
+                    youtube.com/@yourchannel
+                </a>
+            </p></div>
+
+        </header>
+
+        <!-- Executive Summary -->
+        
+            <h2>Executive Summary</h2>
+
+            <p>
+                Enthusiastic and detail-oriented aspiring Python Full Stack
+                Developer with strong foundational knowledge in HTML, CSS,
+                JavaScript, Python, and AI concepts. Passionate about building
+                responsive and user-friendly web applications with continuous
+                learning and problem-solving abilities.
+            </p>
+        
+
+        <!-- Education -->
+        <section>
+            <h2>Education</h2>
+
+            <ul>
+                <li>B.E Computer Science</li>
+                <li>SCAD College of Engineering and Technology</li>
+                <li>2008 - 2012</li>
+            </ul>
+        </section>
+
+        <!-- Internship -->
+         <section class="experience">
+        
+            <div class="exp">
+            <h2>Internship Experience</h2>
+
+            <ul>
+                <li>
+                    <strong>Vetri Technology Solutions</strong> -
+                    Python Full Stack Developer Intern
+                </li>
+
+                <li>
+                    Worked on HTML, CSS, JavaScript, Python, and database
+                    concepts while developing responsive web applications.
+                </li>
+
+                <br>
+
+                <li>
+                    <strong>IIT Chennai</strong> -
+                    Internship in Agentic AI
+                </li>
+
+                <li>
+                    Learned fundamentals of Artificial Intelligence,
+                    Agentic AI systems, and AI-based problem-solving concepts.
+                </li>
+            </ul></div>
+            <div class="exp">
+            <h2>Volunteer Experience</h2>
+
+            <ul>
+                <li>
+                    Assisted in organizing college technical events and workshops.
+                </li>
+
+                <li>
+                    Volunteered in awareness programs and student activities.
+                </li>
+
+                <li>
+                    Helped juniors understand basic web development concepts.
+                </li>
+                 <li>
+                   <span style ="font-weight: bold;" >YouTube Tutor: </span><br>Conducted online tutoring sessions through a YouTube channel, helping aspirants prepare for <span style="font-weight:bold">Government competitive examinations.</span>
+                </li>
+            </ul>
+        </div>
+        </div></section>
+
+        <!-- Skills -->
+        <section>
+            <h2>Skills</h2>
+
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>Python</li>
+                <li>SQL</li>
+                <li>Responsive Web Design</li>
+                <li>AI Basics</li>
+            </ul>
+        </section>
+
+        <!-- Projects -->
+        <section>
+            <h2>Projects</h2>
+
+            <ul>
+                <li>Portfolio Website using HTML and CSS</li>
+                <li>Student Management System using Python</li>
+                <li>Responsive Photo Gallery using CSS Grid</li>
+            </ul>
+        </section>
+
+        <!-- Volunteer Experience -->
+        
+
+        <!-- Languages -->
+        <section>
+            <h2>Languages</h2>
+
+            <ul>
+                <li>English</li>
+                <li>Tamil</li>
+            </ul>
+        </section>
+
+    </div>
+
+</body>
+</html>
